@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="108" fill="#0F294A"/>
+  <rect x="36" y="36" width="440" height="440" rx="84" fill="none" stroke="#2563EB" stroke-opacity="0.35" stroke-width="6"/>
+  <!-- Document / Quote Sheet -->
+  <rect x="122" y="96" width="236" height="310" rx="26" fill="#FFFFFF"/>
+  <rect x="156" y="138" width="112" height="22" rx="11" fill="#0F294A"/>
+  <rect x="156" y="182" width="168" height="14" rx="7" fill="#CBD5E1"/>
+  <rect x="156" y="214" width="142" height="14" rx="7" fill="#CBD5E1"/>
+  <rect x="156" y="246" width="168" height="14" rx="7" fill="#E2E8F0"/>
+  <rect x="156" y="294" width="168" height="46" rx="12" fill="#EFF6FF"/>
+  <rect x="174" y="310" width="76" height="14" rx="7" fill="#2563EB"/>
+  <!-- Precision Badge -->
+  <circle cx="354" cy="348" r="82" fill="#2563EB"/>
+  <circle cx="354" cy="348" r="68" fill="none" stroke="#FFFFFF" stroke-opacity="0.25" stroke-width="4"/>
+  <!-- Yen / Quote Check Symbol -->
+  <path d="M324 316 L354 352 L384 316 M354 352 L354 390 M326 356 L382 356 M326 374 L382 374" fill="none" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
